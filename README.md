@@ -1,7 +1,8 @@
 # Privacy Policy
 
-**Last Updated: March 02, 2026**
-Welcome to MazidMart ("the App"), operated by QatfaCode ("we," "us," or "our"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile and desktop application. Please read this policy carefully. By using the App, you agree to the collection and use of information in accordance with this policy.
+**Mazid Mart Last Updated: March 02, 2026**
+
+Welcome to Mazid Mart ("the App"), operated by QatfaCode ("we," "us," or "our"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile and desktop application. Please read this policy carefully. By using the App, you agree to the collection and use of information in accordance with this policy.
 
 ## 1. Information We Collect
 
