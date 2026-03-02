@@ -2,8 +2,6 @@
 
 **Last Updated: March 02, 2026**
 
-This Privacy Policy describes how your personal information is collected, used, and shared when you install or use the **silver_users** application (the "App").
-
 ## 1. Information We Collect
 
 ### 1.1 Personal Information
