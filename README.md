@@ -1,51 +1,142 @@
-# Privacy Policy
+# Privacy Policy for Mazid Mart
 
-**Mazid Mart Last Updated: March 02, 2026**
+**Last Updated: March 02, 2026**
 
-Welcome to Mazid Mart ("the App"), operated by QatfaCode ("we," "us," or "our"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application. Please read this policy carefully. By using the App, you agree to the collection and use of information in accordance with this policy.
+Mazid Mart (“the App”) is operated by QatfaCode (“we”, “our”, or “us”).
 
-## 1. Information We Collect
+This Privacy Policy explains how we collect, use, disclose, and protect your information when you use our mobile application.
 
-### 1.1 Personal Information
-When you register or use the App, we may collect:
-*   **Account Information:** Name, email address, phone number, and password (handled via Supabase).
-*   **Order Information:** Details about the products you view, add to cart, and purchase.
-*   **Device Information:** IP address, device type, operating system, and App version.
+By accessing or using the App, you agree to this Privacy Policy.
 
-### 1.2 Biometric Data
-If you enable biometric login (Fingerprint or Face ID), the App utilizes the device's built-in authentication systems. **We do not collect or store your biometric data on our servers.** All biometric authentication is handled locally by your device's operating system.
+---
 
-## 2. How We Use Your Information
+# 1. Information We Collect
 
-We use the information we collect to:
-*   Provide and maintain the App's functionality.
-*   Process your orders and manage your account.
-*   Improve and optimize our service.
-*   Communicate with you regarding your orders or account updates.
+## Account Information
+When you create an account or use the App, we may collect:
 
-## 3. Data Storage and Security
+- Full name
+- Email address
+- Phone number
+- Login credentials
 
-*   **Supabase:** We use Supabase as our backend service provider for authentication and data storage. Your data is stored securely according to Supabase's security standards.
-*   **Local Storage:** Some preferences and secure tokens are stored locally on your device using encrypted storage.
-*   **Protection:** We implement a variety of security measures to maintain the safety of your personal information.
+## Order Information
+We may collect information related to your activity within the App, including:
 
-## 4. Third-Party Services
+- Products viewed
+- Cart activity
+- Order history
+- Shipping or delivery details
 
-The App may use third-party services that collect information used to identify you:
-*   **Supabase:** [Privacy Policy](https://supabase.com/privacy)
-*   **Google Play Services / Apple App Store Services**
+## Device Information
+We may automatically collect certain information about your device, including:
 
-## 5. Your Rights
+- Device type and model
+- Operating system version
+- IP address
+- App version
+- Diagnostic and crash information
 
-Depending on your location, you may have rights regarding your personal data, including:
-*   The right to access the data we hold about you.
-*   The right to request the deletion of your data.
-*   The right to correct inaccurate information.
+---
 
-## 6. Changes to This Privacy Policy
+# 2. Biometric Authentication
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+Mazid Mart may support biometric authentication features such as Face ID, Touch ID, or Fingerprint Login.
 
-## 7. Contact Us
+Biometric information is processed locally on your device by the operating system. We do not collect, store, or transmit biometric data to our servers.
 
-If you have any questions about this Privacy Policy, please contact us.
+---
+
+# 3. How We Use Your Information
+
+We use collected information to:
+
+- Create and manage user accounts
+- Process orders and deliveries
+- Provide customer support
+- Improve app functionality and user experience
+- Maintain app security and prevent unauthorized access
+- Send important service-related notifications
+
+---
+
+# 4. Data Storage and Security
+
+We use Supabase for authentication, cloud database services, and secure data storage.
+
+Some information, including login sessions and preferences, may be stored securely on your device using encrypted local storage.
+
+We implement reasonable security measures to protect your information from unauthorized access, disclosure, or misuse.
+
+However, no electronic storage method or internet transmission is completely secure.
+
+---
+
+# 5. Third-Party Services
+
+The App may use trusted third-party services, including:
+
+- Supabase
+- Google Play Services
+- Apple App Store Services
+
+These third-party providers may collect information according to their own privacy policies.
+
+---
+
+# 6. Data Sharing
+
+We do not sell or rent users’ personal information to third parties.
+
+Information may only be shared when necessary to:
+
+- Provide App functionality
+- Process orders and deliveries
+- Comply with legal obligations
+- Protect against fraud, abuse, or security threats
+
+---
+
+# 7. Your Rights
+
+Depending on your region, you may have the right to:
+
+- Access your personal information
+- Correct inaccurate information
+- Request deletion of your account and data
+- Withdraw consent where applicable
+
+To exercise these rights, please contact us.
+
+---
+
+# 8. Data Retention
+
+We retain personal information only for as long as necessary to provide our services, comply with legal obligations, resolve disputes, and enforce our policies.
+
+---
+
+# 9. Children's Privacy
+
+Mazid Mart is not directed toward children under the age of 13.
+
+We do not knowingly collect personal information from children.
+
+If we become aware that a child has provided personal information, we will delete it promptly.
+
+---
+
+# 10. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time.
+
+Any updates will be posted on this page with a revised “Last Updated” date.
+
+---
+
+# 11. Contact Us
+
+If you have any questions about this Privacy Policy or your data, please contact us:
+
+- Company: QatfaCode
+- Email: Qarfacode@gmail.com
