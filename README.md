@@ -1,7 +1,5 @@
 # Privacy Policy for Mazid Mart
 
-**Last Updated: March 02, 2026**
-
 Mazid Mart (“the App”) is operated by QatfaCode (“we”, “our”, or “us”).
 
 This Privacy Policy explains how we collect, use, disclose, and protect your information when you use our mobile application.
@@ -26,18 +24,6 @@ We may collect information related to your activity within the App, including:
 - Products viewed
 - Cart activity
 - Order history
-- Shipping or delivery details
-
-## Device Information
-We may automatically collect certain information about your device, including:
-
-- Device type and model
-- Operating system version
-- IP address
-- App version
-- Diagnostic and crash information
-
----
 
 # 2. Biometric Authentication
 
